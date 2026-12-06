@@ -19,29 +19,35 @@
   },
   "dependencies": {
     "camelize": "^1.0.1",
-    "commander": "^15.0.0",
+    "commander": "^15.1.0",
     "decamelize": "^7.0.0",
     "json5": "^2.2.3",
     "sinon": "^22.1.0"
   },
   "devDependencies": {
     "@types/firefox-webext-browser": "^143.0.1",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@types/sinon": "^22.0.2",
     "c8": "^12.0.0",
-    "eslint": "^10.14.0",
-    "eslint-config-prettier": "^10.1.8",
-    "eslint-plugin-jsdoc": "^65.4.2",
+    "eslint": "^10.16.0",
+    "eslint-config-prettier": "^10.1.9",
+    "eslint-plugin-jsdoc": "^65.7.2",
     "eslint-plugin-prettier": "^5.5.7",
-    "eslint-plugin-regexp": "^3.3.2",
-    "eslint-plugin-unicorn": "^79.0.0",
-    "globals": "^17.13.0",
+    "eslint-plugin-regexp": "^3.3.3",
+    "eslint-plugin-unicorn": "^80.0.0",
+    "glob": "^15.0.0",
+    "globals": "^17.15.0",
+    "minimatch": "^11.0.10",
     "mocha": "^12.0.3",
     "neostandard": "^0.14.1",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.2",
     "prettier-plugin-brace-style": "^0.10.4",
     "typescript": "^7.0.2",
-    "undici": "^8.12.3"
+    "undici": "^8.14.1"
+  },
+  "overrides": {
+    "glob": "$glob",
+    "minimatch": "$minimatch"
   },
   "scripts": {
     "build": "npm run tsc && npm run lint && npm run test",
